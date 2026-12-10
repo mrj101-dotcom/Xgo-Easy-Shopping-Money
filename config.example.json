@@ -1,0 +1,81 @@
+{
+  "api": {
+    "api_key": "",
+    "open_food_facts_api_base_url": "https://world.openfoodfacts.org/api/v2"
+  },
+  "app_name": "Garland Easy Shopping & Money Helper",
+  "buys_anything": false,
+  "currency": "AUD",
+  "demo_only": true,
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "real_prices": false,
+  "saves_data": false,
+  "shop_items": [
+    {
+      "name": "Bread",
+      "price": 4.0
+    },
+    {
+      "name": "Milk",
+      "price": 3.5
+    },
+    {
+      "name": "Eggs",
+      "price": 6.0
+    },
+    {
+      "name": "Apples",
+      "price": 5.0
+    },
+    {
+      "name": "Bananas",
+      "price": 3.0
+    },
+    {
+      "name": "Cheese",
+      "price": 7.0
+    },
+    {
+      "name": "Chicken",
+      "price": 9.0
+    },
+    {
+      "name": "Pasta",
+      "price": 2.5
+    },
+    {
+      "name": "Rice",
+      "price": 5.0
+    },
+    {
+      "name": "Vegetables",
+      "price": 6.0
+    },
+    {
+      "name": "Juice",
+      "price": 6.0
+    },
+    {
+      "name": "Biscuits",
+      "price": 3.5
+    }
+  ],
+  "starting_list": [
+    "Bread",
+    "Milk",
+    "Eggs",
+    "Apples",
+    "Bananas",
+    "Pasta",
+    "Juice"
+  ],
+  "version": "1.3.2",
+  "voice_on": true,
+  "voice_rate": 0.85,
+  "weekly_budget": 50.0
+}
