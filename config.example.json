@@ -3,7 +3,7 @@
     "api_key": "",
     "open_food_facts_api_base_url": "https://world.openfoodfacts.org/api/v2"
   },
-  "app_name": "Garland Easy Shopping & Money Helper",
+  "app_name": "Xgo Easy Shopping & Money Helper",
   "buys_anything": false,
   "currency": "AUD",
   "demo_only": true,
